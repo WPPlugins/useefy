@@ -1,0 +1,233 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: uSeefy\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-03-07 19:02+0000\n"
+"PO-Revision-Date: 2026-04-03 09:46+0000\n"
+"Last-Translator: \n"
+"Language-Team: Polski\n"
+"Language: pl_PL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10 >= 2 && n%10<=4 "
+"&&(n%100<10||n%100 >= 20)? 1 : 2);\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.2; wp-6.9.4; php-8.4.18\n"
+"X-Domain: useefy\n"
+
+#: tmpl/default.php:42 tmpl/default.php:60
+msgid "uSeefy - accessibility tools"
+msgstr "uSeefy - narzędzia dostępności"
+
+#: includes/options.php:35
+msgid "Appearance"
+msgstr "Wygląd"
+
+#: tmpl/default.php:206 includes/options.php:301
+msgid "Big cursor"
+msgstr "Duży kursor"
+
+#: tmpl/default.php:62
+msgid "Close accessibility tools"
+msgstr "Zamknij narzędzia dostępności"
+
+#: useefy.php:527
+msgid "Could not download update: invalid, inactive, or unauthorized license."
+msgstr ""
+"Nie można pobrać aktualizacji: nieprawidłowa, nieaktywna lub nieautoryzowana "
+"licencja."
+
+#: useefy.php:520
+msgid "Could not verify update package integrity (missing hash)."
+msgstr ""
+"Nie można zweryfikować integralności pakietu aktualizacji (brak hasha)."
+
+#: includes/options.php:46
+msgid "Dark"
+msgstr "Ciemny"
+
+#: includes/options.php:54
+msgid "Disable to comply strong GDPR regulation"
+msgstr "Wyłącz w celu zapewnienia pełnej zgodności z wymogami RODO"
+
+#: includes/options.php:77
+msgid "e.g. \"Montserrat\", sans-serif"
+msgstr "np. \"Montserrat\", sans-serif"
+
+#: includes/options.php:69
+msgid "e.g. https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&amp;display=swap"
+msgstr "np. https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&amp;display=swap"
+
+#: includes/options.php:27
+msgid "Enter your license key to receive updates"
+msgstr "Wprowadź klucz licencyjny, aby otrzymywać aktualizacje"
+
+#: useefy.php:556
+msgid ""
+"For these admin-only checks, the plugin may contact update.useefy.com and "
+"send the license key together with technical update metadata needed to "
+"verify entitlement and deliver updates."
+msgstr ""
+"Dla tych kontroli wykonywanych wyłącznie w panelu administracyjnym plugin "
+"może łączyć się z update.useefy.com i przesyłać klucz licencyjny wraz z "
+"technicznymi metadanymi aktualizacji niezbędnymi do weryfikacji uprawnień i "
+"dostarczania aktualizacji."
+
+#: tmpl/default.php:217 includes/options.php:312
+msgid "Hide images"
+msgstr "Ukryj obrazy"
+
+#: tmpl/default.php:119 includes/options.php:216
+msgid "High saturation"
+msgstr "Wysokie nasycenie"
+
+#: tmpl/default.php:162 includes/options.php:257
+msgid "Highlight headings"
+msgstr "Podświetl nagłówki"
+
+#: tmpl/default.php:173 includes/options.php:268
+msgid "Highlight links"
+msgstr "Podświetl linki"
+
+#. URI of the plugin
+msgid "https://useefy.com"
+msgstr "https://useefy.com"
+
+#. Author URI of the plugin
+msgid "https://useefy.com/"
+msgstr "https://useefy.com"
+
+#: tmpl/default.php:143 includes/options.php:238
+msgid "Invert colors"
+msgstr "Odwróć kolory"
+
+#: tmpl/default.php:256 tmpl/default.php:304 tmpl/default.php:352
+msgid "L"
+msgstr "L"
+
+#: tmpl/default.php:275 includes/options.php:342
+msgid "Letter spacing"
+msgstr "Odstępy między literami"
+
+#: includes/options.php:47
+msgid "Light"
+msgstr "Jasny"
+
+#. Description of the plugin
+msgid "Lightweight WCAG Accessibility Plugin."
+msgstr "Lekka wtyczka zwiększająca dostępność cyfrową."
+
+#: tmpl/default.php:107 includes/options.php:205
+msgid "Low saturation"
+msgstr "Niskie nasycenie"
+
+#: tmpl/default.php:246 tmpl/default.php:294 tmpl/default.php:342
+msgid "M"
+msgstr "M"
+
+#: tmpl/default.php:131 includes/options.php:227
+msgid "Monochrome"
+msgstr "Monochromatyczny"
+
+#: includes/options.php:60 includes/options.php:87 includes/options.php:162
+#: includes/options.php:189 includes/options.php:200 includes/options.php:211
+#: includes/options.php:222 includes/options.php:233 includes/options.php:244
+#: includes/options.php:263 includes/options.php:274 includes/options.php:285
+#: includes/options.php:296 includes/options.php:307 includes/options.php:318
+#: includes/options.php:337 includes/options.php:348 includes/options.php:359
+msgid "Off"
+msgstr "Wyłączony"
+
+#: includes/options.php:59 includes/options.php:86 includes/options.php:161
+#: includes/options.php:188 includes/options.php:199 includes/options.php:210
+#: includes/options.php:221 includes/options.php:232 includes/options.php:243
+#: includes/options.php:262 includes/options.php:273 includes/options.php:284
+#: includes/options.php:295 includes/options.php:306 includes/options.php:317
+#: includes/options.php:336 includes/options.php:347 includes/options.php:358
+msgid "On"
+msgstr "Włączony"
+
+#: tmpl/default.php:50
+msgid "Open accessibility tools"
+msgstr "Otwórz narzędzia dostępności"
+
+#: tmpl/default.php:394
+msgid "Powered by "
+msgstr "Dostarczane przez "
+
+#: includes/options.php:81
+msgid "Powered by info"
+msgstr "Informacja o dostawcy"
+
+#: tmpl/default.php:153 includes/options.php:251
+msgid "Readability options"
+msgstr "Opcje czytelności"
+
+#: tmpl/default.php:374
+msgid "Reset"
+msgstr "Zresetuj"
+
+#: tmpl/default.php:236 tmpl/default.php:284 tmpl/default.php:332
+msgid "S"
+msgstr "S"
+
+#: includes/options.php:48
+msgid "System"
+msgstr "Zgodny z systemem"
+
+#: includes/options.php:325
+msgid "Text options"
+msgstr "Opcje tekstu"
+
+#: tmpl/default.php:227 includes/options.php:331
+msgid "Text size"
+msgstr "Rozmiar tekstu"
+
+#: includes/options.php:41
+msgid "Theme"
+msgstr "Motyw panelu"
+
+#: tmpl/default.php:73 includes/options.php:177
+msgid "Theme mode"
+msgstr "Tryb kolorów"
+
+#: useefy.php:534
+msgid "Update package integrity check failed (SHA-256 mismatch)."
+msgstr ""
+"Weryfikacja integralności pakietu aktualizacji nie powiodła się (niezgodność "
+"SHA-256)."
+
+#. Name of the plugin
+#. Author of the plugin
+#: tmpl/default.php:395 includes/options.php:19
+msgid "uSeefy"
+msgstr "uSeefy"
+
+#: useefy.php:555
+msgid ""
+"uSeefy performs update and license validation requests only in the WordPress "
+"admin area."
+msgstr ""
+"uSeefy wykonuje żądania aktualizacji i weryfikacji licencji wyłącznie w "
+"panelu administracyjnym WordPressa."
+
+#: tmpl/default.php:323 includes/options.php:353
+msgid "Word spacing"
+msgstr "Odstępy między wyrazami"
+
+#: tmpl/default.php:266 tmpl/default.php:314 tmpl/default.php:362
+msgid "XL"
+msgstr "XL"
+
+msgid "Free Version"
+msgstr "Wersja darmowa"
+
+msgid "This is the FREE version of uSeefy."
+msgstr "To jest darmowa wersja uSeefy."
+
+msgid "For more functionality you can purchase the PRO version."
+msgstr "Aby uzyskać więcej funkcji, możesz kupić wersję PRO."
+
+msgid "Go Pro"
+msgstr "Przejdź na PRO"

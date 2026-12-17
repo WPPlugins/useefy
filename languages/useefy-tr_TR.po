@@ -1,0 +1,232 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: uSeefy\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-03-07 19:02+0000\n"
+"PO-Revision-Date: 2026-04-03 09:53+0000\n"
+"Last-Translator: \n"
+"Language-Team: Türkçe\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.2; wp-6.9.4; php-8.4.18\n"
+"X-Domain: useefy\n"
+
+#: tmpl/default.php:42 tmpl/default.php:60
+msgid "uSeefy - accessibility tools"
+msgstr "uSeefy - Erişilebilirlik araçları"
+
+#: includes/options.php:35
+msgid "Appearance"
+msgstr "Görünüm"
+
+#: tmpl/default.php:206 includes/options.php:301
+msgid "Big cursor"
+msgstr "Büyük imleç"
+
+#: tmpl/default.php:62
+msgid "Close accessibility tools"
+msgstr "Erişilebilirlik araçlarını kapat"
+
+#: useefy.php:527
+msgid "Could not download update: invalid, inactive, or unauthorized license."
+msgstr "Güncelleme indirilemedi: lisans geçersiz, etkin değil veya yetkisiz."
+
+#: useefy.php:520
+msgid "Could not verify update package integrity (missing hash)."
+msgstr "Güncelleme paketinin bütünlüğü doğrulanamadı (hash eksik)."
+
+#: includes/options.php:46
+msgid "Dark"
+msgstr "Koyu"
+
+#: includes/options.php:54
+msgid "Disable to comply strong GDPR regulation"
+msgstr "KVKK/GDPR uyumluluğu için devre dışı bırak"
+
+#: includes/options.php:77
+msgid "e.g. \"Montserrat\", sans-serif"
+msgstr "örn. \"Montserrat\", sans-serif"
+
+#: includes/options.php:69
+msgid ""
+"e.g. https://fonts.googleapis.com/css2?"
+"family=Montserrat:wght@400;500&amp;display=swap"
+msgstr ""
+"örn. https://fonts.googleapis.com/css2?"
+"family=Montserrat:wght@400;500&amp;display=swap"
+
+#: includes/options.php:27
+msgid "Enter your license key to receive updates"
+msgstr "Güncellemeleri almak için lisans anahtarınızı girin"
+
+#: useefy.php:556
+msgid ""
+"For these admin-only checks, the plugin may contact update.useefy.com and "
+"send the license key together with technical update metadata needed to "
+"verify entitlement and deliver updates."
+msgstr ""
+"Yalnızca yönetim alanındaki bu kontroller için eklenti update.useefy.com ile "
+"iletişime geçebilir ve yetki doğrulaması ile güncellemelerin sağlanması için "
+"gerekli teknik güncelleme meta verileriyle birlikte lisans anahtarını "
+"gönderebilir."
+
+#: tmpl/default.php:217 includes/options.php:312
+msgid "Hide images"
+msgstr "Resimleri gizle"
+
+#: tmpl/default.php:119 includes/options.php:216
+msgid "High saturation"
+msgstr "Yüksek doygunluk"
+
+#: tmpl/default.php:162 includes/options.php:257
+msgid "Highlight headings"
+msgstr "Başlıkları vurgula"
+
+#: tmpl/default.php:173 includes/options.php:268
+msgid "Highlight links"
+msgstr "Bağlantıları vurgula"
+
+#. URI of the plugin
+msgid "https://useefy.com"
+msgstr "https://useefy.com"
+
+#. Author URI of the plugin
+msgid "https://useefy.com/"
+msgstr "https://useefy.com/"
+
+#: tmpl/default.php:143 includes/options.php:238
+msgid "Invert colors"
+msgstr "Renkleri tersine çevir"
+
+#: tmpl/default.php:256 tmpl/default.php:304 tmpl/default.php:352
+msgid "L"
+msgstr "L"
+
+#: tmpl/default.php:275 includes/options.php:342
+msgid "Letter spacing"
+msgstr "Harf boşluğu"
+
+#: includes/options.php:47
+msgid "Light"
+msgstr "Açık"
+
+#. Description of the plugin
+msgid "Lightweight WCAG Accessibility Plugin."
+msgstr "Hafif web erişilebilirlik eklentisi."
+
+#: tmpl/default.php:107 includes/options.php:205
+msgid "Low saturation"
+msgstr "Düşük doygunluk"
+
+#: tmpl/default.php:246 tmpl/default.php:294 tmpl/default.php:342
+msgid "M"
+msgstr "M"
+
+#: tmpl/default.php:131 includes/options.php:227
+msgid "Monochrome"
+msgstr "Monokrom"
+
+#: includes/options.php:60 includes/options.php:87 includes/options.php:162
+#: includes/options.php:189 includes/options.php:200 includes/options.php:211
+#: includes/options.php:222 includes/options.php:233 includes/options.php:244
+#: includes/options.php:263 includes/options.php:274 includes/options.php:285
+#: includes/options.php:296 includes/options.php:307 includes/options.php:318
+#: includes/options.php:337 includes/options.php:348 includes/options.php:359
+msgid "Off"
+msgstr "Devre dışı"
+
+#: includes/options.php:59 includes/options.php:86 includes/options.php:161
+#: includes/options.php:188 includes/options.php:199 includes/options.php:210
+#: includes/options.php:221 includes/options.php:232 includes/options.php:243
+#: includes/options.php:262 includes/options.php:273 includes/options.php:284
+#: includes/options.php:295 includes/options.php:306 includes/options.php:317
+#: includes/options.php:336 includes/options.php:347 includes/options.php:358
+msgid "On"
+msgstr "Etkin"
+
+#: tmpl/default.php:50
+msgid "Open accessibility tools"
+msgstr "Erişilebilirlik araçlarını aç"
+
+#: tmpl/default.php:394
+msgid "Powered by "
+msgstr "Sağlayan: "
+
+#: includes/options.php:81
+msgid "Powered by info"
+msgstr "Sağlayıcı bilgisi"
+
+#: tmpl/default.php:153 includes/options.php:251
+msgid "Readability options"
+msgstr "Okuma seçenekleri"
+
+#: tmpl/default.php:374
+msgid "Reset"
+msgstr "Ayarları sıfırla"
+
+#: tmpl/default.php:236 tmpl/default.php:284 tmpl/default.php:332
+msgid "S"
+msgstr "S"
+
+#: includes/options.php:48
+msgid "System"
+msgstr "Sistem varsayılanı"
+
+#: includes/options.php:325
+msgid "Text options"
+msgstr "Metin seçenekleri"
+
+#: tmpl/default.php:227 includes/options.php:331
+msgid "Text size"
+msgstr "Metin boyutu"
+
+#: includes/options.php:41
+msgid "Theme"
+msgstr "Panel görünümü"
+
+#: tmpl/default.php:73 includes/options.php:177
+msgid "Theme mode"
+msgstr "Görünüm modu"
+
+#: useefy.php:534
+msgid "Update package integrity check failed (SHA-256 mismatch)."
+msgstr ""
+"Güncelleme paketi bütünlük kontrolü başarısız oldu (SHA-256 eşleşmiyor)."
+
+#. Name of the plugin
+#. Author of the plugin
+#: tmpl/default.php:395 includes/options.php:19
+msgid "uSeefy"
+msgstr "uSeefy"
+
+#: useefy.php:555
+msgid ""
+"uSeefy performs update and license validation requests only in the WordPress "
+"admin area."
+msgstr ""
+"uSeefy, güncelleme ve lisans doğrulama isteklerini yalnızca WordPress "
+"yönetim alanında gerçekleştirir."
+
+#: tmpl/default.php:323 includes/options.php:353
+msgid "Word spacing"
+msgstr "Kelime aralığı"
+
+#: tmpl/default.php:266 tmpl/default.php:314 tmpl/default.php:362
+msgid "XL"
+msgstr "XL"
+
+msgid "Free Version"
+msgstr "Ücretsiz sürüm"
+
+msgid "This is the FREE version of uSeefy."
+msgstr "Bu, uSeefy'in ÜCRETSİZ sürümüdür."
+
+msgid "For more functionality you can purchase the PRO version."
+msgstr "Daha fazla özellik için PRO sürümünü satın alabilirsiniz."
+
+msgid "Go Pro"
+msgstr "PRO'ya geç"

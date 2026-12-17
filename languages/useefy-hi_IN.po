@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: uSeefy\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-03-07 19:02+0000\n"
+"PO-Revision-Date: 2026-04-03 09:10+0000\n"
+"Last-Translator: \n"
+"Language-Team: Hindi\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.2; wp-6.9.4; php-8.4.18\n"
+"X-Domain: useefy\n"
+
+#: tmpl/default.php:42 tmpl/default.php:60
+msgid "uSeefy - accessibility tools"
+msgstr "uSeefy - सुगमता उपकरण"
+
+#: includes/options.php:35
+msgid "Appearance"
+msgstr "डिज़ाइन"
+
+#: tmpl/default.php:206 includes/options.php:301
+msgid "Big cursor"
+msgstr "बड़ा कर्सर"
+
+#: tmpl/default.php:62
+msgid "Close accessibility tools"
+msgstr "सुगमता टूल बंद करें"
+
+#: useefy.php:527
+msgid "Could not download update: invalid, inactive, or unauthorized license."
+msgstr "अपडेट डाउनलोड नहीं किया जा सका: लाइसेंस अमान्य, निष्क्रिय या अनधिकृत है।"
+
+#: useefy.php:520
+msgid "Could not verify update package integrity (missing hash)."
+msgstr "अपडेट पैकेज की अखंडता सत्यापित नहीं की जा सकी (हैश अनुपलब्ध)।"
+
+#: includes/options.php:46
+msgid "Dark"
+msgstr "डार्क"
+
+#: includes/options.php:54
+msgid "Disable to comply strong GDPR regulation"
+msgstr "GDPR नियमों का पालन करने के लिए अक्षम करें"
+
+#: includes/options.php:77
+msgid "e.g. \"Montserrat\", sans-serif"
+msgstr "उदा. \"Montserrat\", sans-serif"
+
+#: includes/options.php:69
+msgid "e.g. https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&amp;display=swap"
+msgstr "उदा. https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&display=swap"
+
+#: includes/options.php:27
+msgid "Enter your license key to receive updates"
+msgstr "अपडेट प्राप्त करने के लिए अपनी लाइसेंस कुंजी दर्ज करें"
+
+#: useefy.php:556
+msgid ""
+"For these admin-only checks, the plugin may contact update.useefy.com and "
+"send the license key together with technical update metadata needed to "
+"verify entitlement and deliver updates."
+msgstr ""
+"इन केवल एडमिन जाँचों के लिए, प्लगइन update.useefy.com से संपर्क कर सकता है और पात्रता "
+"सत्यापित करने तथा अपडेट प्रदान करने के लिए आवश्यक तकनीकी अपडेट मेटाडेटा के साथ लाइसेंस "
+"कुंजी भेज सकता है।"
+
+#: tmpl/default.php:217 includes/options.php:312
+msgid "Hide images"
+msgstr "इमेज छिपाएं"
+
+#: tmpl/default.php:119 includes/options.php:216
+msgid "High saturation"
+msgstr "अधिक सैचुरेशन"
+
+#: tmpl/default.php:162 includes/options.php:257
+msgid "Highlight headings"
+msgstr "हेडिंग हाइलाइट करें"
+
+#: tmpl/default.php:173 includes/options.php:268
+msgid "Highlight links"
+msgstr "लिंक हाइलाइट करें"
+
+#. URI of the plugin
+msgid "https://useefy.com"
+msgstr "https://useefy.com"
+
+#. Author URI of the plugin
+msgid "https://useefy.com/"
+msgstr "https://useefy.com/"
+
+#: tmpl/default.php:143 includes/options.php:238
+msgid "Invert colors"
+msgstr "रंगों को उलटें"
+
+#: tmpl/default.php:256 tmpl/default.php:304 tmpl/default.php:352
+msgid "L"
+msgstr "L"
+
+#: tmpl/default.php:275 includes/options.php:342
+msgid "Letter spacing"
+msgstr "अक्षरों के बीच अंतराल"
+
+#: includes/options.php:47
+msgid "Light"
+msgstr "लाइट"
+
+#. Description of the plugin
+msgid "Lightweight WCAG Accessibility Plugin."
+msgstr "वेब सुलभता के लिए हल्का और तेज़ प्लगइन"
+
+#: tmpl/default.php:107 includes/options.php:205
+msgid "Low saturation"
+msgstr "कम सैचुरेशन"
+
+#: tmpl/default.php:246 tmpl/default.php:294 tmpl/default.php:342
+msgid "M"
+msgstr "M"
+
+#: tmpl/default.php:131 includes/options.php:227
+msgid "Monochrome"
+msgstr "मोनोक्रोम"
+
+#: includes/options.php:60 includes/options.php:87 includes/options.php:162
+#: includes/options.php:189 includes/options.php:200 includes/options.php:211
+#: includes/options.php:222 includes/options.php:233 includes/options.php:244
+#: includes/options.php:263 includes/options.php:274 includes/options.php:285
+#: includes/options.php:296 includes/options.php:307 includes/options.php:318
+#: includes/options.php:337 includes/options.php:348 includes/options.php:359
+msgid "Off"
+msgstr "बंद"
+
+#: includes/options.php:59 includes/options.php:86 includes/options.php:161
+#: includes/options.php:188 includes/options.php:199 includes/options.php:210
+#: includes/options.php:221 includes/options.php:232 includes/options.php:243
+#: includes/options.php:262 includes/options.php:273 includes/options.php:284
+#: includes/options.php:295 includes/options.php:306 includes/options.php:317
+#: includes/options.php:336 includes/options.php:347 includes/options.php:358
+msgid "On"
+msgstr "चालू"
+
+#: tmpl/default.php:50
+msgid "Open accessibility tools"
+msgstr "सुगमता टूल खोलें"
+
+#: tmpl/default.php:394
+msgid "Powered by "
+msgstr "द्वारा संचालित "
+
+#: includes/options.php:81
+msgid "Powered by info"
+msgstr "संचालित जानकारी"
+
+#: tmpl/default.php:153 includes/options.php:251
+msgid "Readability options"
+msgstr "पठन विकल्प"
+
+#: tmpl/default.php:374
+msgid "Reset"
+msgstr "सेटिंग्स रीसेट करें"
+
+#: tmpl/default.php:236 tmpl/default.php:284 tmpl/default.php:332
+msgid "S"
+msgstr "S"
+
+#: includes/options.php:48
+msgid "System"
+msgstr "सिस्टम डिफ़ॉल्ट"
+
+#: includes/options.php:325
+msgid "Text options"
+msgstr "टेक्स्ट विकल्प"
+
+#: tmpl/default.php:227 includes/options.php:331
+msgid "Text size"
+msgstr "टेक्स्ट का आकार"
+
+#: includes/options.php:41
+msgid "Theme"
+msgstr "थीम"
+
+#: tmpl/default.php:73 includes/options.php:177
+msgid "Theme mode"
+msgstr "थीम मोड"
+
+#: useefy.php:534
+msgid "Update package integrity check failed (SHA-256 mismatch)."
+msgstr "अपडेट पैकेज की अखंडता जांच विफल रही (SHA-256 मेल नहीं खाता)।"
+
+#. Name of the plugin
+#. Author of the plugin
+#: tmpl/default.php:395 includes/options.php:19
+msgid "uSeefy"
+msgstr "uSeefy"
+
+#: useefy.php:555
+msgid "uSeefy performs update and license validation requests only in the WordPress admin area."
+msgstr "uSeefy अपडेट और लाइसेंस सत्यापन अनुरोध केवल WordPress एडमिन क्षेत्र में करता है।"
+
+#: tmpl/default.php:323 includes/options.php:353
+msgid "Word spacing"
+msgstr "शब्दों के बीच अंतराल"
+
+#: tmpl/default.php:266 tmpl/default.php:314 tmpl/default.php:362
+msgid "XL"
+msgstr "XL"
+
+msgid "Free Version"
+msgstr "मुफ़्त संस्करण"
+
+msgid "This is the FREE version of uSeefy."
+msgstr "यह uSeefy का मुफ़्त संस्करण है।"
+
+msgid "For more functionality you can purchase the PRO version."
+msgstr "अधिक सुविधाओं के लिए आप PRO संस्करण खरीद सकते हैं।"
+
+msgid "Go Pro"
+msgstr "PRO पर जाएँ"
